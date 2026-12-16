@@ -2,7 +2,7 @@
 
 A simple speech-to-text, text-to-speech and voice assistant demo application for Android.
 
-The app targets **SwitchboardSDK 3.3.0**, uses the **v3 JSON audio-graph API**, and is
+The app targets **SwitchboardSDK 3.4.0**, uses the **v3 JSON audio-graph API**, and is
 built with **Jetpack Compose** for the UI. It includes four examples:
 
 - **Sherpa TTS** — synthesize typed text to speech.
